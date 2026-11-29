@@ -95,4 +95,4 @@ Each licence applies only to the files listed in its row. There is no single lic
 
 ## How to cite
 
-> Schulz, O.; Mandalac, V. T.; Preisler, N. (2026): *Dataset Domhof 6, Aachen*. Design Computation, RWTH Aachen University. `DOI`
+> Schulz, O.; Mandalac, V. T.; Preisler, N. (2026): Dataset Domhof 6, Aachen [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24663057
