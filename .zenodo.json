@@ -3,7 +3,7 @@
   "title": "Dataset Domhof 6, Aachen",
   "language": "eng",
   "access_right": "open",
-  "license": "Mixed licences – see LICENSE.md in this record",
+  "license": "custom",
   "description": "<p>As-is dataset of the building Domhof 6 in Aachen, Germany: pictures from site visits, existing and design drawings, an IFC model (IFC4 Reference View), native Archicad and Blender source files, and an RDF graph describing how pictures, drawings and model relate in space.</p><p>Compiled as part of the doctoral dissertation of Oliver Schulz at Design Computation (DC), RWTH Aachen University.</p><p><strong>Mixed licensing:</strong> Licences are set per folder, see <code>LICENSE.md</code> and <code>README.md</code> in this record. All files are licensed under CC BY 4.0, <strong>except</strong> the files in <code>plans/</code> and <code>source/blender/textures/</code>. These are not openly licensed; rights holder: Domkapitel Aachen/Dombauhütte. Reuse only with prior written permission of the rights holder.</p>",
   "creators": [
     {
