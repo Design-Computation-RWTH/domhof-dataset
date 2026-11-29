@@ -3,7 +3,7 @@ message: "If you use this dataset, please cite it as below."
 type: dataset
 title: "Dataset Domhof 6, Aachen"
 version: 1.0.0
-date-released: "YYYY-MM-DD"
+date-released: "2026-11-29"
 authors:
   - family-names: Schulz
     given-names: Oliver
@@ -29,5 +29,4 @@ keywords:
   - IFC
   - RDF
   - SPOT
-license: CC-BY-4.0
 url: "https://github.com/Design-Computation-RWTH/domhof-dataset"
