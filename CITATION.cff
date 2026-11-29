@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Dataset Domhof 6, Aachen"
+version: 1.0.0
+date-released: "YYYY-MM-DD"
+authors:
+  - family-names: Schulz
+    given-names: Oliver
+    affiliation: "Design Computation (DC), RWTH Aachen University"
+    email: schulz@dc.rwth-aachen.de
+    orcid: "https://orcid.org/0000-0002-4722-4621"
+  - family-names: Mandalac
+    given-names: Vera Teodora
+    affiliation: "Design Computation (DC), RWTH Aachen University"
+  - family-names: Preisler
+    given-names: Noëmi
+    affiliation: "Dombauhütte Aachen"
+abstract: >-
+  As-is dataset of the building Domhof 6 in Aachen, Germany: pictures,
+  existing and design drawings, an IFC model, native source files and an
+  RDF graph linking them. Files in plans/ and source/blender/textures/ are
+  not openly licensed (rights holder: Domkapitel Aachen/Dombauhütte);
+  all other files are CC BY 4.0. See LICENSE.md.
+keywords:
+  - Building Information Modelling
+  - Linked Building Data
+  - existing buildings
+  - IFC
+  - RDF
+  - SPOT
+license: CC-BY-4.0
+url: "https://github.com/Design-Computation-RWTH/domhof-dataset"
